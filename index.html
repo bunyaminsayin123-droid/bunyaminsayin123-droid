@@ -1,1 +1,206 @@
-print("merhaba")
+
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bünyamin | Year 9 Python Developer</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-hover: #0284c7;
+            --code-bg: #020617;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: var(--card-bg);
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            border: 1px solid #334155;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.15);
+            color: var(--accent);
+            padding: 0.3rem 0.8rem;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+
+        section {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            border: 1px solid #334155;
+        }
+
+        h2 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 0.5rem;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .skill-card {
+            background: var(--bg-color);
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent);
+        }
+
+        .skill-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .skill-card p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        pre {
+            background: var(--code-bg);
+            padding: 1.2rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: "Courier New", Courier, monospace;
+            font-size: 0.95rem;
+            color: #e2e8f0;
+            border: 1px solid #334155;
+            margin-top: 1rem;
+        }
+
+        .keyword { color: #c084fc; }
+        .func { color: #38bdf8; }
+        .string { color: #4ade80; }
+        .comment { color: #64748b; }
+
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 3rem;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Merhaba! I'm Bünyamin 👋</h1>
+            <p>Year 9 Student in the UK | Aspiring Software Developer</p>
+            <span class="badge">Currently Studying: University of Helsinki MOOC.fi (Part 5)</span>
+        </header>
+
+        <section>
+            <h2>About Me</h2>
+            <p>
+                Hi! I am a Year 9 student based in the United Kingdom with a strong interest in Computer Science and programming. 
+                Alongside my school studies, I am working my way through the University of Helsinki's <strong>Python Programming MOOC</strong>.
+            </p>
+        </section>
+
+        <section>
+            <h2>What I've Learned (MOOC.fi Parts 1–5)</h2>
+            <p>Working up to Part 5 has taught me how Python handles data structures under the hood:</p>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Lists & 2D Matrices</h3>
+                    <p>Iterating through nested lists, grid coordinates, and manipulating 2D arrays (Part 5).</p>
+                </div>
+                <div class="skill-card">
+                    <h3>References & Mutability</h3>
+                    <p>Understanding how Python stores variables in memory and copying lists safely.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Dictionaries & Tuples</h3>
+                    <p>Mapping key-value pairs for fast lookups and using immutable tuples for fixed data.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Functions & Loops</h3>
+                    <p>Writing clean, modular code using nested loops, conditional logic, and string formatting.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Featured Python Snippet</h2>
+            <p>An example of working with dictionaries and tuples from Part 5:</p>
+            <pre><code><span class="comment"># Storing student progress using a dictionary and tuples</span>
+<span class="keyword">def</span> <span class="func">display_progress</span>(student_data: <span class="func">dict</span>):
+    <span class="keyword">for</span> name, info <span class="keyword">in</span> student_data.items():
+        year_group, current_part = info
+        <span class="func">print</span>(<span class="string">f"Merhaba {name}! Year {year_group} - Working on MOOC.fi Part {current_part}."</span>)
+
+students = {
+    <span class="string">"Bünyamin"</span>: (9, 5)
+}
+
+display_progress(students)</code></pre>
+        </section>
+
+        <footer>
+            <p>Hosted on GitHub Pages • <a href="https://github.com" target="_blank">View my GitHub Profile</a></p>
+        </footer>
+    </div>
+
+</body>
+</html>
